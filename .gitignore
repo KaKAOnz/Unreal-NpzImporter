@@ -1,0 +1,16 @@
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+
+Scripts/__pycache__/
+Scripts/*.pyc
+
+.vs/
+.idea/
+*.VC.db
+*.VC.opendb
+
+*.suo
+*.user
+*.userprefs

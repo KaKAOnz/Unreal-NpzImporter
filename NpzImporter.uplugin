@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "NPZ Importer",
+	"Description": "Editor plugin for importing SMPL-X NPZ files via Blender conversion.",
+	"Category": "Import",
+	"CreatedBy": "OpenAI",
+	"CreatedByURL": "https://openai.com",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "NpzImporter",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
